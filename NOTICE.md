@@ -21,3 +21,9 @@ Version 2 adapts [v1](https://github.com/deletfsi/cap-set-growth-constant/tree/9
 - `WeightsAndStepMatrix.lean` updates the corresponding two-sided fixed-point bounds.
 
 The version includes its own search, numerical witnesses, independent verification programs, theorem, audit and verification record. The v1 scoring method and convergence proof remain unchanged. The comparison with the more recent reference commit is numerical. The source attribution above still identifies the original adaptation.
+
+## Version 3
+
+Version 3 adapts [v2](https://github.com/deletfsi/cap-set-growth-constant/tree/31f13067357a8e237af064b931f5fd94bdba61dc/versions/v2) under the same CC BY-NC-SA 4.0 license. The source and modifications for v1 and v2 are identified above. For the broader idea of compatible readers on multiple pivot profiles, see ZeHua Lu, [Appendix C](https://arxiv.org/abs/2611.30110). This implementation uses the affine planes of the binary cube as its entire boundary family.
+
+The three new modules under `CapSetLowerBound/` are `PivotShift.lean` (the binary injection and dual pivots), `Tetrads.lean` (plane masks and reader uniqueness), and `TetradCount.lean` (certified paths and counting). Relative to v2, `NodeColorAndMixed.lean` changes the readers, `NodeRecoveryAndAllNZ.lean` changes recovery and counting, and `WeightsAndStepMatrix.lean` changes both bounds on the resulting price. The other 19 dependency modules and `Growth.lean` are byte-identical. The four numerical witnesses, loss matrices, top-level statements and audit are updated. The new Python checks include an enumeration of reduced bases and an integer calculation of the transfer matrices. AI assistance was used throughout.
