@@ -1,0 +1,106 @@
+Cap set growth constant v4
+Full clean Lean replay with pinned mathlib. UTC times are readings from the verification environment.
+The two build stages shared one initially empty project output directory. Each project module was built once.
+No external timestamp attestation or third-party validation is claimed.
+
+Independent finite checks
+{"end_utc": "2026-12-13T15:05:40Z", "result": "PASS", "start_utc": "2026-12-13T15:04:50Z", "target": "222969266/100000000"}
+{"end_utc": "2026-12-13T15:04:50Z", "file": "v3/verify_tables.py", "result": "PASS", "started_utc": "2026-12-13T15:04:50Z"}
+{"end_utc": "2026-12-13T15:04:52Z", "file": "v3/verify.py", "result": "PASS", "started_utc": "2026-12-13T15:04:50Z"}
+{"end_utc": "2026-12-13T15:05:09Z", "file": "v3/direct.py", "result": "PASS", "started_utc": "2026-12-13T15:04:52Z"}
+{"end_utc": "2026-12-13T15:05:13Z", "file": "v4/second.py", "result": "PASS", "started_utc": "2026-12-13T15:05:09Z"}
+{"end_utc": "2026-12-13T15:05:40Z", "file": "v4/forward.py", "result": "PASS", "started_utc": "2026-12-13T15:05:13Z"}
+affine planes 14 subspaces 200787 selected 72785 PASS
+integer check PASS
+rank 0 count 1
+rank 1 count 127
+rank 2 count 2667
+rank 3 count 11811
+triples 113256949
+90979456 268435456
+ordered triples 19683 PASS
+directed rounding tail 1 PASS
+directed rounding tail 2 PASS
+second checker passed
+PASS geometry |T|,|U|,|M|,|W| 160 200 182 229
+Search model 519 variables 4207 forbidden subsets. Saved mass 90979456
+114 binary flag pairs, four prices and three test vectors agree with Lean
+all 19683 row triples PASS
+integer vector test 0 PASS
+integer vector test 1 PASS
+integer vector test 2 PASS
+Negative controls for eta, block prices, target, block length and X were rejected.
+Accepted fraction 90979456/268435456. Guaranteed one-zero factor 10661655/33554432.
+The second check used C++ for cosets and directed rounding for both tails. The forward check used integer vector comparisons for all three matrices.
+
+Clean Lean build
+{"gcc": "14.2.0", "lean": "4.36.0", "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9", "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842", "python": "3.12.16"}
+Inherited project source bc0a442ba6b334e616dc3a5aa1d63c9c8f3058df
+Original upstream adaptation ed2d37c4b7e28f88e3c1242acb6db4d3c2bd34d4
+{"end_utc": "2026-12-13T14:56:51Z", "file": "v3/CapSetLowerBound/CapBasicsAndSlots.lean", "returncode": 0, "sha256": "39e86198629043d7ff48dd9e9bf8d9b5cfef50615430ac3df9729d6a4a52747f", "start_utc": "2026-12-13T14:56:46Z"}
+{"end_utc": "2026-12-13T14:56:52Z", "file": "v3/Growth.lean", "returncode": 0, "sha256": "83a461c8bb213bc2f4c4a68ecb80a3492a77e4c326c7740cd5641712b3377016", "start_utc": "2026-12-13T14:56:51Z"}
+{"end_utc": "2026-12-13T14:57:01Z", "file": "v3/CapSetLowerBound/AlphabetCoreAndMasks.lean", "returncode": 0, "sha256": "67168cf7e54c8d90728c68c3e9493224b925631db7df17d3e0dd4ea83b51b46b", "start_utc": "2026-12-13T14:56:52Z"}
+{"end_utc": "2026-12-13T14:57:13Z", "file": "v3/CapSetLowerBound/Gadget28Sync.lean", "returncode": 0, "sha256": "66d1dd14d87c755d06d0e60c4075f2d70ba4dcf62acc508be975e3bd2e6e1662", "start_utc": "2026-12-13T14:57:01Z"}
+{"end_utc": "2026-12-13T14:57:20Z", "file": "v3/CapSetLowerBound/SpectralTwoColor.lean", "returncode": 0, "sha256": "2c431201bdb9143e14195960bf80b3b5c6a32115da7e7654a9207f596af9eff7", "start_utc": "2026-12-13T14:57:13Z"}
+{"end_utc": "2026-12-13T14:57:52Z", "file": "v3/CapSetLowerBound/AlphabetSpecs.lean", "returncode": 0, "sha256": "4aaad1de90cadb61a48b7544bd2af7f31b58e6211f76a479ab5c8e15878f5605", "start_utc": "2026-12-13T14:57:20Z"}
+{"end_utc": "2026-12-13T14:58:00Z", "file": "v3/CapSetLowerBound/GenCapAndFiberPullback.lean", "returncode": 0, "sha256": "1c3aa1530bdf786c835280c4a8e49bcc6203f9a8ab267339daf6bbdee87d64e4", "start_utc": "2026-12-13T14:57:52Z"}
+{"end_utc": "2026-12-13T14:58:05Z", "file": "v3/CapSetLowerBound/BinGLAndJacobi.lean", "returncode": 0, "sha256": "5a2c840effb7a6f784c4109c8a09e2ee9e939c850a2d4b0bca077b1149fea678", "start_utc": "2026-12-13T14:58:00Z"}
+{"end_utc": "2026-12-13T14:58:08Z", "file": "v3/CapSetLowerBound/PivotShift.lean", "returncode": 0, "sha256": "e5a9e5faddf2cee3a893c7d097e1f3656ac9f0b623570da29b1a7d4bebb25686", "start_utc": "2026-12-13T14:58:05Z"}
+{"end_utc": "2026-12-13T14:58:11Z", "file": "v3/CapSetLowerBound/Tetrads.lean", "returncode": 0, "sha256": "d56778d2d92ec393475a1205f586fd19e747104c8f53f9919c0210a40181a9a4", "start_utc": "2026-12-13T14:58:08Z"}
+{"end_utc": "2026-12-13T14:59:39Z", "file": "v3/CapSetLowerBound/WindowDPAndMatching.lean", "returncode": 0, "sha256": "7781745b30feebf54203bb20a529816ecc38f4527475a9d6643e019fb0ad11c6", "start_utc": "2026-12-13T14:58:11Z"}
+{"end_utc": "2026-12-13T14:59:48Z", "file": "v3/CapSetLowerBound/SchurPivotAndQPoch.lean", "returncode": 0, "sha256": "150ea953600ded8b3d6ababe7d79f004ff311ade0254e0b886f8bdf969619914", "start_utc": "2026-12-13T14:59:39Z"}
+{"end_utc": "2026-12-13T14:59:50Z", "file": "v3/CapSetLowerBound/TetradCount.lean", "returncode": 0, "sha256": "7c3532f81c1886dc0761e5551bb3192a13a10549d44fc29272ea991163c50109", "start_utc": "2026-12-13T14:59:48Z"}
+{"end_utc": "2026-12-13T15:00:02Z", "file": "v3/CapSetLowerBound/NodeColorAndMixed.lean", "returncode": 0, "sha256": "0c281dfc276c3240504b88dcf0bf4e16e9e00d2fe91f55c4b276e036fd482501", "start_utc": "2026-12-13T14:59:50Z"}
+{"end_utc": "2026-12-13T15:00:10Z", "file": "v3/CapSetLowerBound/NodeRecoveryAndAllNZ.lean", "returncode": 0, "sha256": "2092e3a5a4c19cf065fef77e8861e85074ca0adb4cc6a1bd93356e44e9890a2d", "start_utc": "2026-12-13T15:00:02Z"}
+{"end_utc": "2026-12-13T15:00:22Z", "file": "v3/CapSetLowerBound/BinGLFullRankAndS1.lean", "returncode": 0, "sha256": "d75c2b42c621588e959dd954c77d45dbdc46e561dd2fd323638bde4fc239c91f", "start_utc": "2026-12-13T15:00:10Z"}
+{"end_utc": "2026-12-13T15:00:33Z", "file": "v3/CapSetLowerBound/WindowPreAcceptAndMartingale.lean", "returncode": 0, "sha256": "b57749c397f6d54182d8f11f8aa591d4d175daa37c9a0fdd757110ede7f2ae58", "start_utc": "2026-12-13T15:00:22Z"}
+{"end_utc": "2026-12-13T15:00:44Z", "file": "v3/CapSetLowerBound/PreAcceptSoundAndEta.lean", "returncode": 0, "sha256": "3343260a54e7c8039dd0f0c60f4a4b02d21e6f509476fc46077aabbeb11fe93a", "start_utc": "2026-12-13T15:00:33Z"}
+{"end_utc": "2026-12-13T15:00:50Z", "file": "v3/CapSetLowerBound/SignedFlipAndType1.lean", "returncode": 0, "sha256": "0cd042da805ff6865ec100979e0b9bd3d70da1918a0dfb1165b6945a2400b9b3", "start_utc": "2026-12-13T15:00:44Z"}
+{"end_utc": "2026-12-13T15:01:01Z", "file": "v3/CapSetLowerBound/BaseNodeAndRays.lean", "returncode": 0, "sha256": "890a9c5753eeea5b00a7e75bdb160586709bf5c4636b8a5f3682d4bae64b57b1", "start_utc": "2026-12-13T15:00:50Z"}
+{"end_utc": "2026-12-13T15:01:10Z", "file": "v3/CapSetLowerBound/DimPadAndConeFilling.lean", "returncode": 0, "sha256": "aca023fdaf179ffe0dbfaf781900172450316c042aa94aaa571ffa7bcf69d2a6", "start_utc": "2026-12-13T15:01:01Z"}
+{"end_utc": "2026-12-13T15:01:16Z", "file": "v3/CapSetLowerBound/ParaboloidAndFP64.lean", "returncode": 0, "sha256": "961aa75a162bc4cf95ba073ac3d3640100b97f50db402f6964bcff496de23a88", "start_utc": "2026-12-13T15:01:10Z"}
+{"end_utc": "2026-12-13T15:01:25Z", "file": "v3/CapSetLowerBound/WeightsAndStepMatrix.lean", "returncode": 0, "sha256": "789f476998946472dd2caa298b7dc23315215ed2a23c45d200dc08badda5f501", "start_utc": "2026-12-13T15:01:16Z"}
+{"end_utc": "2026-12-13T15:01:34Z", "file": "v3/CapSetLowerBound/WalkDPAndLiveBad.lean", "returncode": 0, "sha256": "2b5f96d4b83b905f05275d82527c72114d916a2276df44e1919976b07fbfacb4", "start_utc": "2026-12-13T15:01:25Z"}
+{"end_utc": "2026-12-13T15:01:42Z", "file": "v3/CapSetLowerBound/KMatricesAndInclExcl.lean", "returncode": 0, "sha256": "fbce92264f34ce2df78a0a0ebbae6a01e5376e20550534e670040fefc98a8fe3", "start_utc": "2026-12-13T15:01:34Z"}
+{"end_utc": "2026-12-13T15:01:54Z", "file": "v3/CapSetLowerBound/BootstrapCertsAndMain.lean", "returncode": 0, "sha256": "ff02bda559a0b42d8d506f4dce78cc1f3f91861290a6a0f3dc344dad8ce67018", "start_utc": "2026-12-13T15:01:42Z"}
+{"end_utc": "2026-12-13T15:03:27Z", "file": "v3/Solution.lean", "returncode": 0, "sha256": "db2092cb1a61ed4203368a4e4daa5139aac605c3adc00faab20f720398058f4f", "start_utc": "2026-12-13T15:01:54Z"}
+{"end_utc": "2026-12-13T15:03:30Z", "file": "v3/Audit.lean", "returncode": 0, "sha256": "4773def8f753879d75f2d72acbd8f89f6cdc9dddd645ad8ae53599b02083930d", "start_utc": "2026-12-13T15:03:27Z"}
+{"end_utc": "2026-12-13T15:03:56Z", "file": "v4/FlagOuter.lean", "returncode": 0, "sha256": "9310e0d8aef6019de0a83a8476ad40d70b29406cdcf4ba36d8a680f8941d8cab", "start_utc": "2026-12-13T15:03:30Z"}
+{"end_utc": "2026-12-13T15:03:59Z", "file": "v4/FlagBlock.lean", "returncode": 0, "sha256": "6aa896a088db52ed8dfc060a55f6ae473a683a0d7b7f3a521a9ac8c76ae7e01b", "start_utc": "2026-12-13T15:03:56Z"}
+{"end_utc": "2026-12-13T15:04:03Z", "file": "v4/FlagFill.lean", "returncode": 0, "sha256": "076ef0ff2afab8bc691dc5c988b9d49e10ff0cfab2d95792ca1f34c6921f0f2a", "start_utc": "2026-12-13T15:03:59Z"}
+{"end_utc": "2026-12-13T15:04:06Z", "file": "v4/FlagGoal.lean", "returncode": 0, "sha256": "d2cefb53c951c0bf958ebc7515cabda8780f436c8c6d2527df07e48eb7f68810", "start_utc": "2026-12-13T15:04:03Z"}
+{"end_utc": "2026-12-13T15:04:10Z", "file": "v4/FlagCore.lean", "returncode": 0, "sha256": "c68b6c6bdc594978c615c68d444b51f8a83ffce7fe74601d29621dc24e789970", "start_utc": "2026-12-13T15:04:06Z"}
+{"end_utc": "2026-12-13T15:04:14Z", "file": "v4/FlagPrefix.lean", "returncode": 0, "sha256": "8ec5a23d030ff6823094a27506f2db474c1efe0150c1eeb5a4477cb4d84aca61", "start_utc": "2026-12-13T15:04:10Z"}
+{"end_utc": "2026-12-13T15:04:17Z", "file": "v4/CutWheel.lean", "returncode": 0, "sha256": "9832ff9312edb57bf84a23eaecff068805f4dff045b8ff43e67607e937ad9611", "start_utc": "2026-12-13T15:04:14Z"}
+{"end_utc": "2026-12-13T15:04:20Z", "file": "v4/CutMass.lean", "returncode": 0, "sha256": "17cc35b51e034ca622dd4a24bdff6ab7f59261eff86a17f50f4ac3b5c2cb47e1", "start_utc": "2026-12-13T15:04:17Z"}
+{"end_utc": "2026-12-13T15:04:33Z", "file": "v4/FlagTable.lean", "returncode": 0, "sha256": "735c11d69be4a5001eb8c19f93e4216a599132d0a6e5321cf35bf6804d481b52", "start_utc": "2026-12-13T15:04:20Z"}
+{"end_utc": "2026-12-13T15:04:35Z", "file": "v4/FlagGraph.lean", "returncode": 0, "sha256": "6417bfb9b2083512f24536f4f64640a65eb6fcd9c1ee823b4d40e76dffac12b6", "start_utc": "2026-12-13T15:04:33Z"}
+{"end_utc": "2026-12-13T15:04:38Z", "file": "v4/PlaneRows.lean", "returncode": 0, "sha256": "0e69bcc66d3348baf9e28ac7b1bab0007b5d1a40c8cf3e660a45a66dca9e5e45", "start_utc": "2026-12-13T15:04:35Z"}
+{"end_utc": "2026-12-13T15:04:41Z", "file": "v4/BlockProfile.lean", "returncode": 0, "sha256": "1d0837643b35fcb5656bb1241752166d758522b4783b838a7250a8aaa55705a0", "start_utc": "2026-12-13T15:04:38Z"}
+{"end_utc": "2026-12-13T15:04:51Z", "file": "v4/FlagJump.lean", "returncode": 0, "sha256": "c3cd37f0b966db2a6b5b22152068b915796094fa48d5146c77eb68abf456f06a", "start_utc": "2026-12-13T15:04:41Z"}
+{"end_utc": "2026-12-13T15:04:53Z", "file": "v4/RankSquare.lean", "returncode": 0, "sha256": "4a72568dc5ff578e97e372cae23d93d102eb15a39b9e52a92a8ff9f48225921c", "start_utc": "2026-12-13T15:04:51Z"}
+{"end_utc": "2026-12-13T15:04:55Z", "file": "v4/ProbeCover.lean", "returncode": 0, "sha256": "7180190e06e6480ff89f97411a67b52766d22407cb7b4ef97c854df84a642ae4", "start_utc": "2026-12-13T15:04:53Z"}
+{"end_utc": "2026-12-13T15:04:57Z", "file": "v4/KeyArcs.lean", "returncode": 0, "sha256": "27292d77b513cd0f5a11ff2833c5351e5601cce5d9568afa88abbcaa8cdb9a01", "start_utc": "2026-12-13T15:04:55Z"}
+{"end_utc": "2026-12-13T15:05:00Z", "file": "v4/WheelProof.lean", "returncode": 0, "sha256": "0f4f4655e9b3c466091c9ca1fcb7060c987046f69271d6233854238540c372f2", "start_utc": "2026-12-13T15:04:57Z"}
+{"end_utc": "2026-12-13T15:05:07Z", "file": "v4/LineMass.lean", "returncode": 0, "sha256": "d14e170e1f78cdf0af2ee24c1be406e39f3f78a661ceb1b6a019d9f7b4ee4c58", "start_utc": "2026-12-13T15:05:04Z"}
+{"end_utc": "2026-12-13T15:05:11Z", "file": "v4/PlaneMass.lean", "returncode": 0, "sha256": "a8fef5ee2df28befaf9cc6e304bfb1e6e09a465e6856fb60797898462e379c88", "start_utc": "2026-12-13T15:05:07Z"}
+{"end_utc": "2026-12-13T15:05:13Z", "file": "v4/FlagCount.lean", "returncode": 0, "sha256": "922afe0f2decdaececae29b85d55e4dca42be40315b373b064619cd604c33026", "start_utc": "2026-12-13T15:05:11Z"}
+{"end_utc": "2026-12-13T15:05:27Z", "file": "v4/MassValue.lean", "returncode": 0, "sha256": "551548f934fce3496397122ad1953d96c43323ef98886d8f585f79f1ac548c32", "start_utc": "2026-12-13T15:05:13Z"}
+{"end_utc": "2026-12-13T15:05:29Z", "file": "v4/WindowMass.lean", "returncode": 0, "sha256": "fb931ee5adceb4e5cef4e6a804143eaa2f8ae8fbe5c62b2020f536957fe32e38", "start_utc": "2026-12-13T15:05:27Z"}
+{"end_utc": "2026-12-13T15:05:31Z", "file": "v4/FlagSolution.lean", "returncode": 0, "sha256": "1e6cf4af4553c533f4aad6e884cdb88e2fc544c9489717df1858d2992582fbec", "start_utc": "2026-12-13T15:05:29Z"}
+{"end_utc": "2026-12-13T15:05:33Z", "file": "v4/AuditV4.lean", "returncode": 0, "sha256": "569c090ed25c0d9d121bd5de9d965f1f82df232b7136abe4f90154894e2600af", "start_utc": "2026-12-13T15:05:31Z"}
+
+Axiom audit
+'C4aCapSet.lower_v3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C4aCapSet.growth_v3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C4aCapSet.strict_v3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C4aCapSet.above_222967897' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C4aCapSet.Flag.safe_flag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C4aCapSet.Flag.exact_count' depends on axioms: [propext]
+'C4aCapSet.Flag.window_quality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C4aCapSet.Flag.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C4aCapSet.Flag.fill_v4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C4aCapSet.strict_v4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C4aCapSet.lower_v4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C4aCapSet.growth_v4' depends on axioms: [propext, Classical.choice, Quot.sound]
+{"end_utc": "2026-12-13T15:05:33Z", "modules": 52, "result": "PASS", "start_utc": "2026-12-13T14:56:46Z"}
