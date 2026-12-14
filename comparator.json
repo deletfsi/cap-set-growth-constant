@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "C4aCapSet.growth_v4",
+    "C4aCapSet.old_bound_v1",
+    "C4aCapSet.old_bound_v2",
+    "C4aCapSet.old_bound_v3"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

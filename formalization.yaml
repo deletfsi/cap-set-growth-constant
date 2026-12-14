@@ -1,0 +1,91 @@
+version: v0.4
+project:
+  name: A lower bound of 2.22969266 on the cap set growth constant via binary subspace flags
+  description: Let r(n) be the largest size of a subset of the n-dimensional vector space over the
+    field of three elements in which every zero-sum triple is diagonal. The sequence r(n)^(1/n)
+    converges to its supremum over positive dimensions. Its limit is at least 2.22969266, strictly
+    improving the earlier lower bound 2.22967915909.
+  authors:
+  - name: WU
+    github: deletfsi
+  responsible_maintainers:
+  - name: WU
+    github: deletfsi
+  license: CC-BY-NC-SA-4.0
+repository:
+  role: substantive-development
+sources:
+- title: Cap set growth constant, WU v4
+  authors:
+  - name: WU
+    github: deletfsi
+  id: https://github.com/deletfsi/cap-set-growth-constant/tree/39a732e2b70092dc748e480d9ffdb79ef74fb9a7/versions/v4
+  location: METHOD.md and FlagSolution.lean
+  type: research note
+  relationship: formalizes
+  note: This snapshot uses the author’s proof at the pinned release.
+  license: CC-BY-NC-SA-4.0
+- title: A Constructive Lower Bound for the Growth Constant of Ternary Cap Sets
+  authors:
+  - name: ZeHua Lu
+  id: https://arxiv.org/abs/2611.30110
+  type: preprint
+  relationship: adapts
+  note: Two-colour gluing, cone filling and the spectral framework.
+- title: The cap set constant, problem 4a
+  id: https://teorth.github.io/optimizationproblems/constants/4a.html
+  type: web page
+  relationship: background
+related_formalizations:
+- id: https://github.com/math-optimization-problems/c4a-cap-set-constant/tree/ed2d37c4b7e28f88e3c1242acb6db4d3c2bd34d4/lower-bound-lean
+  relationship: Underlying Lean formalization of the 28-step method, adapted under CC BY-NC-SA 4.0.
+    See NOTICE.md for changes.
+- id: https://github.com/deletfsi/cap-set-growth-constant/tree/bc0a442ba6b334e616dc3a5aa1d63c9c8f3058df/versions/v3
+  relationship: Earlier WU construction and convergence proof.
+- id: https://github.com/deletfsi/cap-set-growth-constant/tree/39a732e2b70092dc748e480d9ffdb79ef74fb9a7/versions/v4
+  relationship: Substantive proof reproduced in this branch with a new independent Challenge and
+    additional numerical corollaries.
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05D05
+  - 05B25
+status:
+  scope: Let r(n) be the largest size of a subset of the n-dimensional vector space over the field
+    of three elements in which every zero-sum triple is diagonal. The sequence r(n)^(1/n) converges
+    to its supremum over positive dimensions. Its limit is at least 2.22969266, strictly improving
+    the earlier lower bound 2.22967915909.
+  main_results:
+  - declaration: C4aCapSet.growth_v4
+    file: Solution.lean
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: C4aCapSet.old_bound_v1
+    file: Solution.lean
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: C4aCapSet.old_bound_v2
+    file: Solution.lean
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: C4aCapSet.old_bound_v3
+    file: Solution.lean
+    comparator_config: comparator.json
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: AI-assisted mathematical exploration, certificate generation, proof development,
+      replay scripts, documentation and preparation of the comparison files.
+  notes: WU directs the research and maintains the development. Precise model revisions and aggregate
+    costs for the source research are not recorded. No model output serves as a proof oracle.
+fidelity:
+  divergences: The primary result is growth_v4. The old_bound declarations give weaker numerical
+    consequences by transitivity. They do not reproduce earlier versions of the construction. The
+    exact growth constant and optimality of the search remain open.
+review:
+  status: self-assessed
+  notes: The original release includes a Lean axiom audit and numerical replay. No independent human
+    review of this comparison snapshot is claimed.

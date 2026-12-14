@@ -1,3 +1,7 @@
+# Verification snapshot
+
+The original notice below describes the source release. This branch collects the proof modules at the root, adds an independent statement, and deduces earlier numerical bounds as corollaries. The v3 entry module is renamed WalkV3 and FlagSolution becomes Solution. The source release retains the search and separate numerical checks.
+
 # Attribution and changes
 
 The Lean development adapts *Cap Set Constant Lower Bound (C_4a)* by the contributors to [math-optimization-problems/c4a-cap-set-constant](https://github.com/math-optimization-problems/c4a-cap-set-constant), commit [ed2d37c4b7e28f88e3c1242acb6db4d3c2bd34d4](https://github.com/math-optimization-problems/c4a-cap-set-constant/commit/ed2d37c4b7e28f88e3c1242acb6db4d3c2bd34d4), published under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The [license](LICENSE) is reproduced from that commit. The upstream authors retain their rights. No endorsement is implied.

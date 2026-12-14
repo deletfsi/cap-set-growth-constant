@@ -1,0 +1,92 @@
+name = "CapSetLowerBound"
+version = "1.0.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[leanOptions]
+Elab.async = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "BlockProfile"
+
+[[lean_lib]]
+name = "CapSetLowerBound"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "CutMass"
+
+[[lean_lib]]
+name = "CutWheel"
+
+[[lean_lib]]
+name = "FlagBlock"
+
+[[lean_lib]]
+name = "FlagCore"
+
+[[lean_lib]]
+name = "FlagCount"
+
+[[lean_lib]]
+name = "FlagFill"
+
+[[lean_lib]]
+name = "FlagGoal"
+
+[[lean_lib]]
+name = "FlagGraph"
+
+[[lean_lib]]
+name = "FlagJump"
+
+[[lean_lib]]
+name = "FlagOuter"
+
+[[lean_lib]]
+name = "FlagPrefix"
+
+[[lean_lib]]
+name = "FlagTable"
+
+[[lean_lib]]
+name = "Growth"
+
+[[lean_lib]]
+name = "KeyArcs"
+
+[[lean_lib]]
+name = "LineMass"
+
+[[lean_lib]]
+name = "MassValue"
+
+[[lean_lib]]
+name = "PlaneMass"
+
+[[lean_lib]]
+name = "PlaneRows"
+
+[[lean_lib]]
+name = "ProbeCover"
+
+[[lean_lib]]
+name = "RankSquare"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "WalkV3"
+
+[[lean_lib]]
+name = "WheelProof"
+
+[[lean_lib]]
+name = "WindowMass"
